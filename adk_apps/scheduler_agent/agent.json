@@ -1,0 +1,18 @@
+{
+  "name": "scheduler_agent",
+  "description": "Scheduling agent for Prompt Wars Copilot.",
+  "defaultInputModes": ["text/plain"],
+  "defaultOutputModes": ["application/json"],
+  "skills": [
+    {
+      "id": "schedule_sessions",
+      "name": "Schedule Sessions",
+      "description": "Suggest or create calendar study sessions.",
+      "tags": ["calendar", "schedule"]
+    }
+  ],
+  "url": "https://SCHEDULER_AGENT_URL/a2a/scheduler_agent",
+  "capabilities": {},
+  "version": "1.0.0"
+}
+

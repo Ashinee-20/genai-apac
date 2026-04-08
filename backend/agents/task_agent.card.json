@@ -1,0 +1,18 @@
+{
+  "name": "task_agent",
+  "description": "Creates tasks from user study or research goals.",
+  "defaultInputModes": ["text/plain"],
+  "defaultOutputModes": ["application/json"],
+  "skills": [
+    {
+      "id": "create_tasks",
+      "name": "Create Tasks",
+      "description": "Turn a goal into practical tasks.",
+      "tags": ["tasks", "planning", "productivity"]
+    }
+  ],
+  "url": "https://TASK_AGENT_URL/a2a/task_agent",
+  "capabilities": {},
+  "version": "1.0.0"
+}
+

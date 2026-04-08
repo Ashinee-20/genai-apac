@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+jinja2
+python-dotenv
+pydantic
+google-adk
+google-genai
+google-cloud-firestore
+google-api-python-client
+google-auth
+google-auth-oauthlib
+a2a-sdk
+

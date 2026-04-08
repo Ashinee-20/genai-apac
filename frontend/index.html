@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My AI News Updater</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <p class="eyebrow">Google-native multi-agent prototype</p>
+      <h1>My AI News Updater</h1>
+      <p class="lede">
+        Latest AI news, concise summaries, action items, notes, and scheduling in one clean workflow.
+      </p>
+    </section>
+
+    <section class="grid">
+      <div class="panel">
+        <h2>Run workflow</h2>
+        <form id="workflow-form">
+          <label for="query">Ask the copilot</label>
+          <textarea id="query" name="query" rows="5" placeholder="Give me today's top AI news, summarize 3 items, and schedule time to read tomorrow"></textarea>
+
+          <label class="checkbox">
+            <input type="checkbox" id="calendar" name="calendar" />
+            <span>Create calendar event when Google mode is enabled</span>
+          </label>
+
+          <button id="execute-button" type="submit">
+            <span id="button-spinner" class="spinner hidden"></span>
+            <span id="button-text">Execute</span>
+          </button>
+        </form>
+        <p id="run-status" class="run-status hidden">Running your workflow. This may take a few seconds.</p>
+      </div>
+
+      <div class="panel">
+        <h2>Sample Questions</h2>
+        <p class="sample-copy">Click any prompt to load it into the textbox.</p>
+        <div class="sample-list">
+          <button type="button" class="sample-question" data-question="Give me today's top AI news, summarize 3 updates, save notes, and schedule 30 minutes tomorrow">Today's top AI news with summary and schedule</button>
+          <button type="button" class="sample-question" data-question="Find the most important AI product launches this week and give me 3 action items">AI product launches this week</button>
+          <button type="button" class="sample-question" data-question="Summarize the latest news about OpenAI, Google DeepMind, and Anthropic">OpenAI, Google, and Anthropic updates</button>
+          <button type="button" class="sample-question" data-question="Show me the biggest AI news in education and save short notes for each update">AI news in education</button>
+          <button type="button" class="sample-question" data-question="Give me the latest AI hardware news and schedule a 30 minute reading block tomorrow evening">AI hardware news and reading slot</button>
+          <button type="button" class="sample-question" data-question="Find recent AI safety news, summarize 3 developments, and list follow-up actions">AI safety developments</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="results panel">
+      <div class="results-head">
+        <h2>Output</h2>
+        <span id="status-pill">idle</span>
+      </div>
+      <div id="results-container" class="results-container">
+        <div class="empty-state">Run the workflow to see formatted results.</div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

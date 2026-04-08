@@ -1,0 +1,18 @@
+{
+  "name": "scheduler_agent",
+  "description": "Schedules study blocks and reminders.",
+  "defaultInputModes": ["text/plain"],
+  "defaultOutputModes": ["application/json"],
+  "skills": [
+    {
+      "id": "schedule_time",
+      "name": "Schedule Time",
+      "description": "Suggest or create time blocks in Google Calendar.",
+      "tags": ["calendar", "schedule", "time-blocking"]
+    }
+  ],
+  "url": "https://SCHEDULER_AGENT_URL/a2a/scheduler_agent",
+  "capabilities": {},
+  "version": "1.0.0"
+}
+

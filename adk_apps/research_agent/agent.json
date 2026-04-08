@@ -1,0 +1,18 @@
+{
+  "name": "research_agent",
+  "description": "Research discovery and summarization agent for Prompt Wars Copilot.",
+  "defaultInputModes": ["text/plain"],
+  "defaultOutputModes": ["application/json"],
+  "skills": [
+    {
+      "id": "summarize_papers",
+      "name": "Summarize Papers",
+      "description": "Suggest and summarize relevant papers for a topic.",
+      "tags": ["research", "papers", "summary"]
+    }
+  ],
+  "url": "https://RESEARCH_AGENT_URL/a2a/research_agent",
+  "capabilities": {},
+  "version": "1.0.0"
+}
+
